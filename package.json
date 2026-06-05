@@ -1,0 +1,67 @@
+{
+  "name": "auto-width-height-rem",
+  "displayName": "Auto Width Height Rem",
+  "description": "Auto generate width/height in rem from background images",
+  "version": "1.0.0",
+  "publisher": "libufan",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/auto-width-height-rem.git"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:css",
+    "onLanguage:scss",
+    "onLanguage:sass",
+    "onLanguage:less",
+    "onLanguage:vue"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "css"
+      },
+      {
+        "id": "scss"
+      },
+      {
+        "id": "sass"
+      },
+      {
+        "id": "less"
+      },
+      {
+        "id": "vue"
+      }
+    ],
+    "configuration": {
+      "title": "Auto Width Height Rem",
+      "properties": {
+        "autoWidthHeightRem.fontSize": {
+          "type": "number",
+          "default": 100,
+          "description": "Base font-size in pixels for rem calculation (default: 100, so 1rem = 100px)"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/vscode": "^1.74.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "image-size": "^2.0.2"
+  }
+}

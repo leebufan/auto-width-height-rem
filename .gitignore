@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+out/
+DOCS.html
+INSTALL.md
+SETUP.md
+icon-prompt.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code extension packages
+*.vsix
+
+# Claude config
+.claude/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test images (too large, not needed)
+test/images/

@@ -1,0 +1,16 @@
+/* Test CSS file for Auto Width Height Rem extension */
+
+.banner {
+  background-image: url('./images/test-banner.png');
+  /* Type 'whr' here and press Tab to auto-generate width/height */
+}
+
+.hero {
+  background: url('./images/test-banner.png') no-repeat center center;
+  /* Type 'whr' here too */
+}
+
+.card {
+  background-image: url("./images/test-banner.png");
+  background-size: cover;
+}

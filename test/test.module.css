@@ -1,0 +1,11 @@
+/* React CSS Module test file */
+
+.banner {
+  background-image: url('./images/test-banner.png');
+  /* Type 'whr' here to test React CSS Modules support */
+}
+
+.hero {
+  background: url('./images/test-banner.png') no-repeat center center;
+  /* Type 'whr' here too */
+}
